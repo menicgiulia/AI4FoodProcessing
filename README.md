@@ -76,62 +76,7 @@ AI4FoodProcessing/
 │   ├── Available for download via Google Drive: https://drive.google.com/drive/folders/1yFPhhOpX5XsdMhQRPujv6uXoC6mYMxxx?usp=drive_link
 │
 ├── Metrics/
-│   ├── BERT_Neural_Network_Classifier_AUC.pkl                # Numeric AUC: area under the ROC curve summarizing classifier’s discrimination
-│   ├── BERT_Neural_Network_Classifier_AUP.pkl                # Numeric AUP: area under the Precision–Recall curve (average precision)
-│   ├── BERT_Neural_Network_Classifier_PRC.pkl                # Precision–Recall curve data: (precision, recall) pairs per threshold
-│   ├── BERT_Neural_Network_Classifier_ROC.pkl                # ROC curve data: (FPR, TPR) pairs per threshold
-│
-│   ├── BERT_Random_Forest_Classifier_AUC.pkl                 # Numeric AUC for Random Forest model
-│   ├── BERT_Random_Forest_Classifier_AUP.pkl                 # Numeric AUP for Random Forest model
-│   ├── BERT_Random_Forest_Classifier_PRC.pkl                 # PR curve data for Random Forest model
-│   ├── BERT_Random_Forest_Classifier_ROC.pkl                 # ROC curve data for Random Forest model
-│
-│   ├── BERT_XGBoost_Classifier_AUC.pkl                       # Numeric AUC for XGBoost model
-│   ├── BERT_XGBoost_Classifier_AUP.pkl                       # Numeric AUP for XGBoost model
-│   ├── BERT_XGBoost_Classifier_PRC.pkl                       # PR curve data for XGBoost model
-│   ├── BERT_XGBoost_Classifier_ROC.pkl                       # ROC curve data for XGBoost model
-│
-│   ├── BioBERT_Neural_Network_Classifier_AUC.pkl             # Numeric AUC for BioBERT Neural Net
-│   ├── BioBERT_Neural_Network_Classifier_AUP.pkl             # Numeric AUP for BioBERT Neural Net
-│   ├── BioBERT_Neural_Network_Classifier_PRC.pkl             # PR curve data for BioBERT Neural Net
-│   ├── BioBERT_Neural_Network_Classifier_ROC.pkl             # ROC curve data for BioBERT Neural Net
-│
-│   ├── BioBERT_Random_Forest_Classifier_AUC.pkl              # Numeric AUC for BioBERT Random Forest
-│   ├── BioBERT_Random_Forest_Classifier_AUP.pkl              # Numeric AUP for BioBERT Random Forest
-│   ├── BioBERT_Random_Forest_Classifier_PRC.pkl              # PR curve data for BioBERT Random Forest
-│   ├── BioBERT_Random_Forest_Classifier_ROC.pkl              # ROC curve data for BioBERT Random Forest
-│
-│   ├── BioBERT_XGBoost_Classifier_AUC.pkl                    # Numeric AUC for BioBERT XGBoost
-│   ├── BioBERT_XGBoost_Classifier_AUP.pkl                    # Numeric AUP for BioBERT XGBoost
-│   ├── BioBERT_XGBoost_Classifier_PRC.pkl                    # PR curve data for BioBERT XGBoost
-│   ├── BioBERT_XGBoost_Classifier_ROC.pkl                    # ROC curve data for BioBERT XGBoost
-│
-│   ├── Explanatory_model_num_of_additives_AUC.pkl            # AUC for model using additive counts
-│   ├── Explanatory_model_num_of_additives_AUP.pkl            # AUP for model using additive counts
-│   ├── Explanatory_model_num_of_additives_PRC.pkl            # PR curve data for additive-count model
-│   ├── Explanatory_model_num_of_additives_ROC.pkl            # ROC curve data for additive-count model
-│
-│   ├── Explanatory_model_num_of_ingredients_AUC.pkl          # AUC for model using ingredient counts
-│   ├── Explanatory_model_num_of_ingredients_AUP.pkl          # AUP for model using ingredient counts
-│   ├── Explanatory_model_num_of_ingredients_PRC.pkl          # PR curve data for ingredient-count model
-│   ├── Explanatory_model_num_of_ingredients_ROC.pkl          # ROC curve data for ingredient-count model
-│
-│   ├── FoodProX_model_11_nutrients_AUC.pkl                   # AUC for FoodProX (11 nutrients)
-│   ├── FoodProX_model_11_nutrients_AUP.pkl                   # AUP for FoodProX (11 nutrients)
-│   ├── FoodProX_model_11_nutrients_PRC.pkl                   # PR curve data for FoodProX (11 nutrients)
-│   ├── FoodProX_model_11_nutrients_ROC.pkl                   # ROC curve data for FoodProX (11 nutrients)
-│
-│   ├── FoodProX_model_11_nutrients_and_additives_AUC.pkl     # AUC for FoodProX (nutrients + additives)
-│   ├── FoodProX_model_11_nutrients_and_additives_AUP.pkl     # AUP for FoodProX (nutrients + additives)
-│   ├── FoodProX_model_11_nutrients_and_additives_PRC.pkl     # PR curve data for nutrients + additives
-│   ├── FoodProX_model_11_nutrients_and_additives_ROC.pkl     # ROC curve data for nutrients + additives
-│
-│   ├── NOVA_AUC_Scores.pdf                                   # Bar-plot of ROC AUC scores across NOVA categories
-│   ├── NOVA_AUP_Scores.pdf                                   # Bar-plot of PR AUP scores across NOVA categories
-│   ├── NOVA_interp_PRC_Curves.pdf                            # Interpolated PR curves for NOVA groups
-│   ├── NOVA_interp_ROC_Curves.pdf                            # Interpolated ROC curves for NOVA groups
-│   ├── NOVA_raw_PRC_Curves.pdf                               # Raw PR curves for NOVA groups
-│   └── NOVA_raw_ROC_Curves.pdf                               # Raw ROC curves for NOVA groups
+│   └── NOVA_AUC_AUP_scores.pdf                               # AUC and AUP scores for NOVA groups
 │
 └── README.md
 ```
